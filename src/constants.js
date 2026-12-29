@@ -26,6 +26,31 @@ import evoastraLogo from './assets/company_logo/evoastra.png';
 
 export const projects = [
   {
+    id: 'hair-atelier',
+    title: 'Hair Atelier — Founder-Led Hair Artistry Brand',
+    shortTitle: 'Hair Atelier',
+    visual: 'default',
+    eyebrow: 'BRAND & DIGITAL EXPERIENCE',
+    description: 'A premium, founder-led hair artistry brand experience created for Reshma Khapangi in Bengaluru. The website presents the brand identity, signature looks, artistry archive, founder story, interactive style concierge and appointment enquiry journey.',
+    tags: ['Brand Experience', 'React', 'Web Design', 'Vercel', 'Interactive UX'],
+    category: ['Live Projects'],
+    webapp: 'https://hair-atelier-nine.vercel.app/',
+    status: 'Live website · Personal project',
+  },
+  {
+    id: 'reshma-portfolio',
+    title: 'Reshma Khapangi — Personal Hairstylist Portfolio',
+    shortTitle: 'Reshma Portfolio',
+    visual: 'default',
+    eyebrow: 'CREATIVE PORTFOLIO & INTERACTIVE UX',
+    description: 'A personal portfolio for Reshma Khapangi, Senior Hairstylist & Beauty Artist. Features her signature hair looks, services, editorial gallery, lookbook comparison, The Reshma Edit style-discovery experience and appointment enquiry.',
+    tags: ['Personal Portfolio', 'Creative Direction', 'Interactive UX', 'React', 'Vercel'],
+    category: ['Live Projects'],
+    webapp: 'https://reshma-khapangi-portfolio.vercel.app/',
+    status: 'Live website · Personal project',
+  },
+
+  {
     id: 'nexus',
     title: 'NEXUS — Autonomous Data Analyst',
     shortTitle: 'NEXUS',
